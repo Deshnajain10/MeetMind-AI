@@ -1,0 +1,16 @@
+
+MEETING TITLE: Weekly Team Project Meeting
+
+The team discussed the development progress of the new website.
+
+Rahul will complete the frontend design by Friday.
+
+Priya will prepare the database documentation.
+
+Aman will review the backend APIs and fix pending issues.
+
+The testing phase will begin next Monday.
+
+Everyone should submit their assigned tasks before the deadline.
+
+The project manager will review the final progress report.
